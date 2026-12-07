@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Videos - CamVoyage</title>
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body class="videos-page">
+
+<header class="navbar">
+    <div class="logo">CamVoyage</div>
+
+    <ul class="nav-menu">
+        <li><a href="home page.html">Home</a></li>
+        <li><a href="photos.html">Photos</a></li>
+        <li><a href="videos.html">Videos</a></li>
+    </ul>
+
+    <div class="nav-right">
+        <a href="photos.html#buy" class="buy-btn">Buy Photos</a>
+    </div>
+</header>
+
+<section class="page-header">
+    <h1>Travel Videos</h1>
+    <p>Watch cinematic short travel clips</p>
+</section>
+
+<!-- SHORTS SECTION -->
+
+<section class="video-section">
+
+    <h2 class="section-title">
+        Travel Shorts
+    </h2>
+
+    <div class="shorts-grid">
+
+        <!-- SHORT 1 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel1.mp4">
+            </video>
+
+             <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+            <button class="like-btn">
+                   ❤️
+             </button>
+
+     </div>
+
+        </div>
+
+        <!-- SHORT 2 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel2.mp4">
+            </video>
+              <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+        <button class="like-btn">
+            ❤️
+        </button>
+
+    </div>
+
+        </div>
+
+        <!-- SHORT 3 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel3.mp4">
+            </video>
+             <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+        <button class="like-btn">
+            ❤️
+        </button>
+
+    </div>
+
+        </div>
+
+         <!-- SHORT 4 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel4.mp4">
+            </video>
+             <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+        <button class="like-btn">
+            ❤️
+        </button>
+
+    </div>
+
+
+        </div>
+
+         <!-- SHORT 5 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel5.mp4">
+            </video>
+             <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+        <button class="like-btn">
+            ❤️
+        </button>
+
+    </div>
+
+        </div>
+
+         <!-- SHORT 6 -->
+        <div class="short-card">
+            <video muted loop onclick="openVideo(this)">
+                <source src="videos/reel6.mp4">
+            </video>
+             <!-- ACTION BUTTONS -->
+    <div class="short-actions">
+
+        <button class="like-btn">
+            ❤️
+        </button>
+
+    </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- YOUTUBE SECTION -->
+
+<section class="video-section">
+
+    <h2 class="section-title">
+        Cinematic YouTube Videos
+    </h2>
+
+    <div class="youtube-grid">
+
+        <div class="youtube-card">
+            <iframe
+            src="https://www.youtube.com/embed/Scxs7L0vhZ4"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+        <div class="youtube-card">
+            <iframe
+            src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+            allowfullscreen>
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- VIDEO POPUP -->
+
+<div class="video-popup" id="videoPopup">
+
+    <span class="close-popup"
+    onclick="closeVideo()">
+        ✕
+    </span>
+
+    <video id="popupVideo" controls autoplay>
+        <source src="">
+    </video>
+
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
